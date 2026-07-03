@@ -1,0 +1,20 @@
+# SSH Keys
+*.pem
+*.key
+ansible-master-key
+ansible-master-key.pub
+
+# Ansible Vault
+vault_password.txt
+playbooks/vault_password.txt
+
+# Retry files
+*.retry
+
+# OS files
+.DS_Store
+Thumbs.db
+O
+# Python cache
+__pycache__/
+*.pyc
